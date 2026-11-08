@@ -50,7 +50,7 @@ If your project includes a specific install script or packaging method, replace 
 
 - Inspired by the visual identity of EvolvusOS26
 - Built for KDE Plasma users who want a modern desktop experience
-- Made by Evolvus Team
+- Made by Evolvus Team.
 
 ## License
 
